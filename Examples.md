@@ -3,9 +3,9 @@ Atl. Oc. 1½ mi S. of Shackleford Banks + 2 mi E of Beaufort Inlet. County Carte
 
 As always, it helps to look at the actual situation and figure out mentally all of the places where the description could be interpreted to be true.
 
-![Orthogonal offsets from two named places](https://github.com/VertNet/georefcalculator/blob/master/docs/images/ShacklefordBanksTwoOffsets.png)
-
 For this one, one half of where it would be true is in a north-south band as wide as east-west width of the inlet at its center (~0.68 mi), plus the twice the uncertainty in the distance measurement from the description (c). The other half of where it would be true is in a shape like the banks, but wider by the twice the uncertainty in the distance measurement from the description (½ mi). So, basically, we want to find the intersection of a band 1.68 mi wide centered 2 mi E of the center of Beaufort Inlet with a fat Shackleford Banks shape (0.5 mi buffer all around it) displaced 1.5 mi S from where the banks are located.
+
+![Orthogonal offsets from two named places](https://github.com/VertNet/georefcalculator/blob/master/docs/images/ShacklefordBanksTwoOffsets.png)
 
 Now to calculate it. The longitude of the final point should be calculated by going 2 mi E from the center of the Inlet (34.692926, -76.670739 from Google Maps, more or less), which, according to the georeferencing calculator should be at 34.692926, -76.6356112. The latitude of the final point should be calculated by going 1.5 mi south of the center of the banks at the longitude given above (34.680797, -76.635611 from Google Maps, by my reckoning). So the final point should be at 34.680797, -76.6356112. 
 
@@ -26,6 +26,8 @@ Measurement error: 0
 Distance units: mi
 Distance precision: 1/2 mi
 ```
+![Orthogonal offsets from two named places calculation](https://github.com/VertNet/georefcalculator/blob/master/docs/images/ShacklefordCalculation.png)
+
 **Final answer**: 
 ```
 decimalLatitude: 34.680797
