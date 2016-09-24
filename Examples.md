@@ -3,7 +3,7 @@ Atl. Oc. 1½ mi S. of Shackleford Banks + 2 mi E of Beaufort Inlet. County Carte
 
 As always, it helps to look at the actual situation and figure out mentally all of the places where the description could be interpreted to be true.
 
-For this one, one half of where it would be true is in a north-south band as wide as east-west width of the inlet at its center (~0.68 mi), plus the twice the uncertainty in the distance measurement from the description (c). The other half of where it would be true is in a shape like the banks, but wider by the twice the uncertainty in the distance measurement from the description (½ mi). So, basically, we want to find the intersection of a band 1.68 mi wide centered 2 mi E of the center of Beaufort Inlet with a fat Shackleford Banks shape (0.5 mi buffer all around it) displaced 1.5 mi S from where the banks are located.
+For this one, one half of where it would be true is in a north-south band as wide as east-west width of the inlet at its center (~0.68 mi), plus the twice the uncertainty in the distance measurement from the description (c). The other half of where it would be true is in a shape like the banks, but wider by the twice the uncertainty in the distance measurement from the description (1/2 mi). So, basically, we want to find the intersection of a band 1.68 mi wide centered 2 mi E of the center of Beaufort Inlet with a fat Shackleford Banks shape (0.5 mi buffer all around it) displaced 1.5 mi S from where the banks are located.
 
 ![Orthogonal offsets from two named places](https://github.com/VertNet/georefcalculator/blob/master/docs/images/ShacklefordBanksTwoOffsets.png)
 
